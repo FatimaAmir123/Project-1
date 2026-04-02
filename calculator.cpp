@@ -7,7 +7,7 @@ int main() {
     double num1, num2;
 
     // Prompt user to enter operator and numbers
-    cout << "Enter operator: +, -, *, / , ^: ";
+    cout << "Enter operator: +, -, *, / , ^, %: ";
     cin >> op;
 
     cout << "Enter two operands: ";
@@ -35,6 +35,9 @@ int main() {
         case '^':
            cout << num1 << " ^ " << num2<<" = " << pow(num1,num2);
            break;
+        case '%':
+            cout << (int) num1 << " % " << (int) num2 << " = " << (int) num1 % (int) num2;
+            break;
         default:
             // Error message for invalid operator
             cout << "Error! operator is not correct";
